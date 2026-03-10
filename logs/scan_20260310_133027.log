@@ -1,0 +1,28 @@
+⚠️  获取已安装技能失败: Command '['clawhub', 'list', '--json']' returned non-zero exit status 1.
+⚠️  获取技能失败: Command '['clawhub', 'explore', '--json', '--limit=200', '--sort=newest']' returned non-zero exit status 1.
+⚠️  获取技能失败: Command '['clawhub', 'explore', '--json', '--limit=100', '--sort=downloads']' returned non-zero exit status 1.
+⚠️  获取技能失败: Command '['clawhub', 'explore', '--json', '--limit=100', '--sort=trending']' returned non-zero exit status 1.
+
+============================================================
+🚀 OpenClaw Skill Scanner - 2026-03-10 13:30:27
+============================================================
+
+📦 步骤 1/4: 获取已安装技能...
+   已安装: 0 个技能
+
+🌐 步骤 2/4: 从 ClawHub 获取技能...
+🔍 正在从 ClawHub 获取技能（排序: newest, 限制: 200）...
+🔍 正在从 ClawHub 获取技能（排序: downloads, 限制: 100）...
+🔍 正在从 ClawHub 获取技能（排序: trending, 限制: 100）...
+   去重后: 0 个技能
+
+🎯 步骤 3/4: 筛选和排序技能...
+📊 正在筛选和排序技能...
+✅ 筛选出 0 个推荐技能
+
+💾 步骤 4/4: 保存结果...
+
+============================================================
+✅ 扫描完成！推荐 0 个技能
+============================================================
+

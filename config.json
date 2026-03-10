@@ -1,0 +1,35 @@
+{
+  "server": {
+    "port": 8765,
+    "host": "localhost",
+    "auto_start": false
+  },
+  "scanner": {
+    "limit": 25,
+    "sources": [
+      "clawhub"
+    ],
+    "sort_options": [
+      "newest",
+      "downloads",
+      "trending"
+    ],
+    "exclude_recent_days": 7
+  },
+  "scoring": {
+    "downloads_weight": 0.3,
+    "installs_weight": 0.3,
+    "stars_weight": 0.2,
+    "freshness_weight": 0.2
+  },
+  "notification": {
+    "enabled": true,
+    "channels": ["feishu"],
+    "report_url": "http://localhost:8765"
+  },
+  "logging": {
+    "level": "INFO",
+    "max_files": 30,
+    "max_size_mb": 10
+  }
+}

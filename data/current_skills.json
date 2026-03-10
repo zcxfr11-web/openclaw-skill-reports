@@ -1,0 +1,736 @@
+{
+  "timestamp": "2026-03-10T13:36:10.570645",
+  "installed_skills": [
+    "peekaboo",
+    "edison-agent-reach"
+  ],
+  "recommended_skills": [
+    {
+      "slug": "caldav-calendar",
+      "displayName": "Caldav Calendar",
+      "summary": "Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud, etc.) using vdirsyncer + khal. Works on Linux.",
+      "tags": {
+        "latest": "1.0.1"
+      },
+      "stats": {
+        "comments": 19,
+        "downloads": 17492,
+        "installsAllTime": 151,
+        "installsCurrent": 151,
+        "stars": 168,
+        "versions": 2
+      },
+      "createdAt": 1767580455544,
+      "updatedAt": 1772074835576,
+      "latestVersion": {
+        "version": "1.0.1",
+        "createdAt": 1767663916915,
+        "changelog": "Added more instruction for how to update events",
+        "license": null
+      },
+      "metadata": {
+        "os": [
+          "linux"
+        ],
+        "systems": null
+      },
+      "score": 7.37227970730425,
+      "recommend_reason": "高下载量（17492） | 高安装量（151） | 较新技能 | 高星标（168）"
+    },
+    {
+      "slug": "session-logs",
+      "displayName": "Session-logs",
+      "summary": "Search and analyze your own session logs (older/parent conversations) using jq.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 0,
+        "downloads": 15420,
+        "installsAllTime": 733,
+        "installsCurrent": 722,
+        "stars": 12,
+        "versions": 1
+      },
+      "createdAt": 1770136427000,
+      "updatedAt": 1772076676886,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1770136427000,
+        "changelog": "Initial release of session-logs.\n\n- Enables searching and analyzing your session logs (past conversations) with jq and ripgrep (rg).\n- Provides bash command examples for session discovery, keyword searches, extracting messages, cost summaries, and tool usage breakdowns.\n- Documents JSONL session file structure, roles, and content types.\n- Lists session log file locations and naming conventions.\n- Includes tips for managing and querying large, append-only session histories.",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 7.358421783685868,
+      "recommend_reason": "高下载量（15420） | 高安装量（733） | 较新技能 | 高星标（12）"
+    },
+    {
+      "slug": "marketing-mode",
+      "displayName": "Marketing Mode",
+      "summary": "Marketing Mode combines 23 comprehensive marketing skills covering strategy, psychology, content, SEO, conversion optimization, and paid growth. Use when users need marketing strategy, copywriting, SEO help, conversion optimization, paid advertising, or any marketing tactic.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 7,
+        "downloads": 15449,
+        "installsAllTime": 109,
+        "installsCurrent": 106,
+        "stars": 104,
+        "versions": 1
+      },
+      "createdAt": 1769016558544,
+      "updatedAt": 1773111815048,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1769016558544,
+        "changelog": "Complete marketing knowledge base: 23 skills including marketing ideas, psychology, SEO, CRO, paid ads, and launch strategy",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 7.326293555445448,
+      "recommend_reason": "高下载量（15449） | 高安装量（109） | 最近更新 | 高星标（104）"
+    },
+    {
+      "slug": "markdown-converter",
+      "displayName": "Markdown Converter",
+      "summary": "Convert documents and files to Markdown using markitdown. Use when converting PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx, .xls), HTML, CSV, JSON, XML, images (with EXIF/OCR), audio (with transcription), ZIP archives, YouTube URLs, or EPubs to Markdown format for LLM processing or text analysis.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 1,
+        "downloads": 16688,
+        "installsAllTime": 153,
+        "installsCurrent": 148,
+        "stars": 96,
+        "versions": 1
+      },
+      "createdAt": 1767651965151,
+      "updatedAt": 1772065539606,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1767651965151,
+        "changelog": "",
+        "license": null
+      },
+      "metadata": null,
+      "score": 7.2975624256666585,
+      "recommend_reason": "高下载量（16688） | 高安装量（153） | 较新技能 | 高星标（96）"
+    },
+    {
+      "slug": "humanize-ai-text",
+      "displayName": "Humanize AI text",
+      "summary": "Humanize AI-generated text to bypass detection. This humanizer rewrites ChatGPT, Claude, and GPT content to sound natural and pass AI detectors like GPTZero,...",
+      "tags": {
+        "latest": "1.0.1"
+      },
+      "stats": {
+        "comments": 8,
+        "downloads": 27841,
+        "installsAllTime": 118,
+        "installsCurrent": 113,
+        "stars": 123,
+        "versions": 2
+      },
+      "createdAt": 1769995006129,
+      "updatedAt": 1772177197771,
+      "latestVersion": {
+        "version": "1.0.1",
+        "createdAt": 1771756867954,
+        "changelog": "humanize-ai-text 1.0.1\n\n- No code changes detected in this release.\n- Documentation and usage instructions remain unchanged.\n- Maintains compatibility and functionality as described in the previous version.",
+        "license": null
+      },
+      "metadata": null,
+      "score": 7.281178024827161,
+      "recommend_reason": "高下载量（27841） | 高安装量（118） | 较新技能 | 高星标（123）"
+    },
+    {
+      "slug": "answeroverflow",
+      "displayName": "Answer Overflow",
+      "summary": "Search indexed Discord community discussions via Answer Overflow. Find solutions to coding problems, library issues, and community Q&A that only exist in Discord conversations.",
+      "tags": {
+        "latest": "1.0.2"
+      },
+      "stats": {
+        "comments": 0,
+        "downloads": 10409,
+        "installsAllTime": 119,
+        "installsCurrent": 113,
+        "stars": 114,
+        "versions": 3
+      },
+      "createdAt": 1769560708311,
+      "updatedAt": 1772065840450,
+      "latestVersion": {
+        "version": "1.0.2",
+        "createdAt": 1769561820919,
+        "changelog": "Add description frontmatter",
+        "license": null
+      },
+      "metadata": null,
+      "score": 7.2755856389201226,
+      "recommend_reason": "高下载量（10409） | 高安装量（119） | 较新技能 | 高星标（114）"
+    },
+    {
+      "slug": "stock-market-pro",
+      "displayName": "Stock Market Pro",
+      "summary": "Yahoo Finance (yfinance) powered stock analysis skill: quotes, fundamentals, ASCII trends, high-resolution charts (RSI/MACD/BB/VWAP/ATR), plus optional web a...",
+      "tags": {
+        "latest": "1.2.12"
+      },
+      "stats": {
+        "comments": 9,
+        "downloads": 17319,
+        "installsAllTime": 109,
+        "installsCurrent": 103,
+        "stars": 113,
+        "versions": 4
+      },
+      "createdAt": 1769671384220,
+      "updatedAt": 1772064336021,
+      "latestVersion": {
+        "version": "1.2.12",
+        "createdAt": 1771174597458,
+        "changelog": "Improve README/positioning copy (toolkit-style).",
+        "license": null
+      },
+      "metadata": null,
+      "score": 7.2454695564547125,
+      "recommend_reason": "高下载量（17319） | 高安装量（109） | 较新技能 | 高星标（113）"
+    },
+    {
+      "slug": "superdesign",
+      "displayName": "SuperDesign",
+      "summary": "Expert frontend design guidelines for creating beautiful, modern UIs. Use when building landing pages, dashboards, or any user interface.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 1,
+        "downloads": 16619,
+        "installsAllTime": 127,
+        "installsCurrent": 126,
+        "stars": 95,
+        "versions": 1
+      },
+      "createdAt": 1767719074735,
+      "updatedAt": 1772065836042,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1767719074735,
+        "changelog": "Frontend design guidelines based on SuperDesign patterns",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 7.199585298814035,
+      "recommend_reason": "高下载量（16619） | 高安装量（127） | 较新技能 | 高星标（95）"
+    },
+    {
+      "slug": "gifgrep",
+      "displayName": "Gifgrep",
+      "summary": "Search GIF providers with CLI/TUI, download results, and extract stills/sheets.",
+      "tags": {
+        "latest": "1.0.1"
+      },
+      "stats": {
+        "comments": 0,
+        "downloads": 10419,
+        "installsAllTime": 702,
+        "installsCurrent": 689,
+        "stars": 4,
+        "versions": 2
+      },
+      "createdAt": 1767488226016,
+      "updatedAt": 1772065235893,
+      "latestVersion": {
+        "version": "1.0.1",
+        "createdAt": 1767545342229,
+        "changelog": "",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 7.104538991013044,
+      "recommend_reason": "高下载量（10419） | 高安装量（702） | 较新技能"
+    },
+    {
+      "slug": "youtube-api-skill",
+      "displayName": "YouTube",
+      "summary": "YouTube Data API integration with managed OAuth. Search videos, manage playlists, access channel data, and interact with comments. Use this skill when users want to interact with YouTube. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).",
+      "tags": {
+        "latest": "1.0.3"
+      },
+      "stats": {
+        "comments": 4,
+        "downloads": 21485,
+        "installsAllTime": 60,
+        "installsCurrent": 58,
+        "stars": 114,
+        "versions": 4
+      },
+      "createdAt": 1770193581120,
+      "updatedAt": 1772065840450,
+      "latestVersion": {
+        "version": "1.0.3",
+        "createdAt": 1770756366839,
+        "changelog": "- Added metadata in SKILL.md for clawdbot integration, including an emoji and required environment variable.\n- No functional changes to code or documentation content.",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 7.098585638945686,
+      "recommend_reason": "高下载量（21485） | 高安装量（60） | 较新技能 | 高星标（114）"
+    },
+    {
+      "slug": "imsg",
+      "displayName": "Imsg",
+      "summary": "iMessage/SMS CLI for listing chats, history, watch, and sending.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 0,
+        "downloads": 8847,
+        "installsAllTime": 672,
+        "installsCurrent": 667,
+        "stars": 16,
+        "versions": 1
+      },
+      "createdAt": 1767545348833,
+      "updatedAt": 1773111614625,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1767545348833,
+        "changelog": "",
+        "license": null
+      },
+      "metadata": {
+        "os": [
+          "darwin"
+        ],
+        "systems": null
+      },
+      "score": 6.989378090703931,
+      "recommend_reason": "高下载量（8847） | 高安装量（672） | 最近更新 | 高星标（16）"
+    },
+    {
+      "slug": "baidu-search",
+      "displayName": "baidu web search",
+      "summary": "Search the web using Baidu AI Search Engine (BDSE). Use for live information, documentation, or research topics.",
+      "tags": {
+        "latest": "1.1.0"
+      },
+      "stats": {
+        "comments": 18,
+        "downloads": 28803,
+        "installsAllTime": 208,
+        "installsCurrent": 204,
+        "stars": 65,
+        "versions": 8
+      },
+      "createdAt": 1770291754419,
+      "updatedAt": 1772777558277,
+      "latestVersion": {
+        "version": "1.1.0",
+        "createdAt": 1770955893565,
+        "changelog": "- Added detailed usage instructions and request parameter documentation for the Baidu Search skill.\n- Described available filters, including resource type, advanced search, website blocking, and date ranges.\n- Provided example commands for common search tasks.\n- Outlined current capability: fully functional for live Baidu web, image, and video search.",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 6.897502137945369,
+      "recommend_reason": "高下载量（28803） | 高安装量（208） | 最近更新 | 高星标（65）"
+    },
+    {
+      "slug": "oracle",
+      "displayName": "Oracle",
+      "summary": "Use the @steipete/oracle CLI to bundle a prompt plus the right files and get a second-model review (API or browser) for debugging, refactors, design checks, or cross-validation.",
+      "tags": {
+        "latest": "1.0.1"
+      },
+      "stats": {
+        "comments": 0,
+        "downloads": 8859,
+        "installsAllTime": 670,
+        "installsCurrent": 660,
+        "stars": 10,
+        "versions": 2
+      },
+      "createdAt": 1767545370678,
+      "updatedAt": 1773111621694,
+      "latestVersion": {
+        "version": "1.0.1",
+        "createdAt": 1767652013275,
+        "changelog": "",
+        "license": null
+      },
+      "metadata": null,
+      "score": 6.86697863615069,
+      "recommend_reason": "高下载量（8859） | 高安装量（670） | 最近更新 | 高星标（10）"
+    },
+    {
+      "slug": "playwright-mcp",
+      "displayName": "Playwright MCP",
+      "summary": "Browser automation via Playwright MCP server. Navigate websites, click elements, fill forms, extract data, take screenshots, and perform full browser automation workflows.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 2,
+        "downloads": 17759,
+        "installsAllTime": 248,
+        "installsCurrent": 237,
+        "stars": 58,
+        "versions": 1
+      },
+      "createdAt": 1770565004575,
+      "updatedAt": 1772065836042,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1770565004575,
+        "changelog": "Initial release",
+        "license": null
+      },
+      "metadata": {
+        "os": [
+          "linux",
+          "darwin",
+          "win32"
+        ],
+        "systems": null
+      },
+      "score": 6.822585298817896,
+      "recommend_reason": "高下载量（17759） | 高安装量（248） | 较新技能 | 高星标（58）"
+    },
+    {
+      "slug": "healthcheck",
+      "displayName": "healthcheck",
+      "summary": "Track water and sleep with JSON file storage",
+      "tags": {
+        "latest": "1.0.2"
+      },
+      "stats": {
+        "comments": 0,
+        "downloads": 11636,
+        "installsAllTime": 567,
+        "installsCurrent": 562,
+        "stars": 5,
+        "versions": 3
+      },
+      "createdAt": 1769963234507,
+      "updatedAt": 1773112646326,
+      "latestVersion": {
+        "version": "1.0.2",
+        "createdAt": 1769965007932,
+        "changelog": "- Renamed skill from \"health-tracker\" to \"healthcheck\"\n- Simplified and rewrote documentation for conciseness and clarity\n- Shortened all Node.js one-liners for recording and managing water and sleep data\n- Updated data format: renamed fields (e.g., \"timestamp\" → \"time\"), edited usage examples\n- Removed metadata and some advanced examples (e.g., reminders, detailed stats)\n- Focused on essential file operations: add, update, delete, and stats for water/sleep records",
+        "license": null
+      },
+      "metadata": null,
+      "score": 6.800357697257957,
+      "recommend_reason": "高下载量（11636） | 高安装量（567） | 最近更新"
+    },
+    {
+      "slug": "byterover",
+      "displayName": "ByteRover",
+      "summary": "You MUST use this for gathering contexts before any work. This is a Knowledge management for AI agents. Use `brv` to store and retrieve project patterns, dec...",
+      "tags": {
+        "latest": "2.0.0"
+      },
+      "stats": {
+        "comments": 4,
+        "downloads": 26164,
+        "installsAllTime": 105,
+        "installsCurrent": 96,
+        "stars": 76,
+        "versions": 3
+      },
+      "createdAt": 1769508805216,
+      "updatedAt": 1772421886918,
+      "latestVersion": {
+        "version": "2.0.0",
+        "createdAt": 1772421871970,
+        "changelog": "Version 2.0.0\n\n- Major overhaul of documentation: unified guidance, streamlined explanations, and revised quick reference.\n- Removed separate troubleshooting and workflow files; key guides are now integrated directly into SKILL.md.\n- Expanded usage scenarios, best practices, and error handling within the main documentation.\n- Added clear step-by-step setup, command usage, and context management workflows.\n- Clarified local vs. cloud features and authentication requirements for all commands.",
+        "license": null
+      },
+      "metadata": null,
+      "score": 6.781058360243207,
+      "recommend_reason": "高下载量（26164） | 高安装量（105） | 较新技能 | 高星标（76）"
+    },
+    {
+      "slug": "n8n-workflow-automation",
+      "displayName": "n8n workflow automation",
+      "summary": "Designs and outputs n8n workflow JSON with robust triggers, idempotency, error handling, logging, retries, and human-in-the-loop review queues. Use when you need an auditable automation that won’t silently fail.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 4,
+        "downloads": 15468,
+        "installsAllTime": 99,
+        "installsCurrent": 97,
+        "stars": 78,
+        "versions": 1
+      },
+      "createdAt": 1768664321187,
+      "updatedAt": 1772065240363,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1768664321187,
+        "changelog": "Initial release of n8n-workflow-automation skill.\n\n- Designs and outputs n8n workflow JSON with robust triggers, idempotency, error handling, logging, retries, and review queues.\n- Supports both cron and webhook triggers with configurable schedules and data contracts.\n- Outputs include workflow design specs, importable n8n JSON, and runbooks (on request).\n- Features audit logging, error notification, human-in-the-loop review queues, and safeguards against silent failures.\n- Omits secrets from outputs and enforces least-privilege by design.",
+        "license": null
+      },
+      "metadata": null,
+      "score": 6.775539335924219,
+      "recommend_reason": "高下载量（15468） | 高安装量（99） | 较新技能 | 高星标（78）"
+    },
+    {
+      "slug": "memory-setup",
+      "displayName": "Memory Setup",
+      "summary": "Enable and configure Moltbot/Clawdbot memory search for persistent context. Use when setting up memory, fixing \"goldfish brain,\" or helping users configure memorySearch in their config. Covers MEMORY.md, daily logs, and vector search setup.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 4,
+        "downloads": 14196,
+        "installsAllTime": 149,
+        "installsCurrent": 146,
+        "stars": 70,
+        "versions": 1
+      },
+      "createdAt": 1769568045678,
+      "updatedAt": 1772075447554,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1769568045678,
+        "changelog": "Initial release: Complete guide to enabling and configuring Moltbot/Clawdbot memory search. Covers config, file structure, daily logs, and troubleshooting. Turn your agent from goldfish to elephant.",
+        "license": null
+      },
+      "metadata": null,
+      "score": 6.766326927812422,
+      "recommend_reason": "高下载量（14196） | 高安装量（149） | 较新技能 | 高星标（70）"
+    },
+    {
+      "slug": "qmd",
+      "displayName": "Qmd",
+      "summary": "Local search/indexing CLI (BM25 + vectors + rerank) with MCP mode.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 5,
+        "downloads": 18139,
+        "installsAllTime": 195,
+        "installsCurrent": 190,
+        "stars": 63,
+        "versions": 1
+      },
+      "createdAt": 1767545374981,
+      "updatedAt": 1772065836042,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1767545374981,
+        "changelog": "",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 6.76358529881944,
+      "recommend_reason": "高下载量（18139） | 高安装量（195） | 较新技能 | 高星标（63）"
+    },
+    {
+      "slug": "camsnap",
+      "displayName": "Camsnap",
+      "summary": "Capture frames or clips from RTSP/ONVIF cameras.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 0,
+        "downloads": 8881,
+        "installsAllTime": 661,
+        "installsCurrent": 652,
+        "stars": 4,
+        "versions": 1
+      },
+      "createdAt": 1767545306244,
+      "updatedAt": 1773111608292,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1767545306244,
+        "changelog": "",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 6.726577602046127,
+      "recommend_reason": "高下载量（8881） | 高安装量（661） | 最近更新"
+    },
+    {
+      "slug": "things-mac",
+      "displayName": "Things Mac",
+      "summary": "Manage Things 3 via the `things` CLI on macOS (add/update projects+todos via URL scheme; read/search/list from the local Things database). Use when a user asks Clawdbot to add a task to Things, list inbox/today/upcoming, search tasks, or inspect projects/areas/tags.",
+      "tags": {
+        "latest": "1.0.0"
+      },
+      "stats": {
+        "comments": 0,
+        "downloads": 8449,
+        "installsAllTime": 632,
+        "installsCurrent": 628,
+        "stars": 13,
+        "versions": 1
+      },
+      "createdAt": 1767545384979,
+      "updatedAt": 1772064940106,
+      "latestVersion": {
+        "version": "1.0.0",
+        "createdAt": 1767545384979,
+        "changelog": "",
+        "license": null
+      },
+      "metadata": {
+        "os": [
+          "darwin"
+        ],
+        "systems": null
+      },
+      "score": 6.609216167938967,
+      "recommend_reason": "高下载量（8449） | 高安装量（632） | 较新技能 | 高星标（13）"
+    },
+    {
+      "slug": "gmail",
+      "displayName": "Gmail",
+      "summary": "Gmail API integration with managed OAuth. Read, send, and manage emails, threads, labels, and drafts. Use this skill when users want to interact with Gmail. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).",
+      "tags": {
+        "latest": "1.0.6"
+      },
+      "stats": {
+        "comments": 3,
+        "downloads": 22011,
+        "installsAllTime": 177,
+        "installsCurrent": 166,
+        "stars": 56,
+        "versions": 7
+      },
+      "createdAt": 1770021074275,
+      "updatedAt": 1772065836042,
+      "latestVersion": {
+        "version": "1.0.6",
+        "createdAt": 1770755759017,
+        "changelog": "- Added clawdbot metadata for skill compatibility and requirements.\n- Declared required environment variable (`MATON_API_KEY`) in the metadata section.\n- No changes to functional documentation or API usage.",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 6.569585298822831,
+      "recommend_reason": "高下载量（22011） | 高安装量（177） | 较新技能 | 高星标（56）"
+    },
+    {
+      "slug": "browser-use",
+      "displayName": "Browser Use",
+      "summary": "Automates browser interactions for web testing, form filling, screenshots, and data extraction. Use when the user needs to navigate websites, interact with w...",
+      "tags": {
+        "latest": "1.0.2"
+      },
+      "stats": {
+        "comments": 5,
+        "downloads": 21466,
+        "installsAllTime": 181,
+        "installsCurrent": 178,
+        "stars": 50,
+        "versions": 3
+      },
+      "createdAt": 1769388231012,
+      "updatedAt": 1773111956882,
+      "latestVersion": {
+        "version": "1.0.2",
+        "createdAt": 1771476812023,
+        "changelog": "- Documentation reworked and simplified for clarity and easier reference.\n- Audience broadened: Skill now addresses general browser automation, not just sandboxed/cloud use.\n- Install modes, tunnel setup, and environment variable explanations are removed for a more concise guide.\n- New dedicated sections for browser modes, session management, essential commands, and Python execution.\n- Updated and better-organized CLI command reference.\n- Usage examples and options for real/Chromium/cloud browsers are clarified with practical guidance.\n- For full advanced setup details, directs users to the official README.",
+        "license": null
+      },
+      "metadata": null,
+      "score": 6.5423044994390605,
+      "recommend_reason": "高下载量（21466） | 高安装量（181） | 最近更新 | 高星标（50）"
+    },
+    {
+      "slug": "news-summary",
+      "displayName": "News Summary",
+      "summary": "This skill should be used when the user asks for news updates, daily briefings, or what's happening in the world. Fetches news from trusted international RSS feeds and can create voice summaries.",
+      "tags": {
+        "latest": "1.0.1"
+      },
+      "stats": {
+        "comments": 1,
+        "downloads": 18713,
+        "installsAllTime": 140,
+        "installsCurrent": 137,
+        "stars": 57,
+        "versions": 2
+      },
+      "createdAt": 1767689741145,
+      "updatedAt": 1772161264358,
+      "latestVersion": {
+        "version": "1.0.1",
+        "createdAt": 1767689990078,
+        "changelog": "- Added detailed documentation of news sources and RSS feed usage, with example `curl` commands for BBC, Reuters, NPR, and Al Jazeera.\n- Clarified workflows for fetching, parsing, and summarizing news headlines, both as text and as short audio using OpenAI TTS.\n- Included example output format for news summaries, grouped by topic.\n- Outlined best practices: concise coverage (5–8 stories), balanced perspectives, and citation guidance.\n- No functional changes to skill logic—documentation only.",
+        "license": null
+      },
+      "metadata": null,
+      "score": 6.4859485948078675,
+      "recommend_reason": "高下载量（18713） | 高安装量（140） | 较新技能 | 高星标（57）"
+    },
+    {
+      "slug": "imap-smtp-email",
+      "displayName": "imap-smtp-email",
+      "summary": "Read and send email via IMAP/SMTP. Check for new/unread messages, fetch content, search mailboxes, mark as read/unread, and send emails with attachments. Wor...",
+      "tags": {
+        "latest": "0.0.9"
+      },
+      "stats": {
+        "comments": 7,
+        "downloads": 20721,
+        "installsAllTime": 155,
+        "installsCurrent": 151,
+        "stars": 48,
+        "versions": 9
+      },
+      "createdAt": 1769680455625,
+      "updatedAt": 1772525259571,
+      "latestVersion": {
+        "version": "0.0.9",
+        "createdAt": 1772525235079,
+        "changelog": "- Clarified configuration and troubleshooting instructions for Gmail accounts.\n- Added explicit notes that Gmail requires an App Password (not your regular password) for IMAP and SMTP.\n- Provided a link to Google's App Password generation page.\n- Improved security notes to highlight App Password requirements for Gmail.\n- No functional changes; documentation updates only.",
+        "license": null
+      },
+      "metadata": {
+        "os": null,
+        "systems": null
+      },
+      "score": 6.379034645194838,
+      "recommend_reason": "高下载量（20721） | 高安装量（155） | 最近更新 | 高星标（48）"
+    }
+  ]
+}

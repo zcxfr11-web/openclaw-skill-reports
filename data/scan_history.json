@@ -1,0 +1,321 @@
+[
+  {
+    "timestamp": "2026-03-10T13:14:11.677878",
+    "skills": [
+      {
+        "slug": "agent-browser",
+        "score": 9.999387142890573
+      },
+      {
+        "slug": "obsidian",
+        "score": 9.999380167347285
+      },
+      {
+        "slug": "self-improving-agent",
+        "score": 9.9967251073213
+      },
+      {
+        "slug": "skill-creator",
+        "score": 9.996416817265281
+      },
+      {
+        "slug": "summarize",
+        "score": 9.993368931625913
+      },
+      {
+        "slug": "tavily-search",
+        "score": 9.989105889497772
+      },
+      {
+        "slug": "find-skills",
+        "score": 9.98257919821589
+      },
+      {
+        "slug": "weather",
+        "score": 9.961209178383175
+      },
+      {
+        "slug": "nano-banana-pro",
+        "score": 9.960380018966882
+      },
+      {
+        "slug": "gog",
+        "score": 9.927500126455783
+      },
+      {
+        "slug": "github",
+        "score": 9.918687405313035
+      },
+      {
+        "slug": "notion",
+        "score": 9.918687405311415
+      },
+      {
+        "slug": "openai-whisper",
+        "score": 9.918687405308722
+      },
+      {
+        "slug": "nano-pdf",
+        "score": 9.91864110230176
+      },
+      {
+        "slug": "mcporter",
+        "score": 9.779379971278777
+      },
+      {
+        "slug": "proactive-agent",
+        "score": 9.626102394818737
+      },
+      {
+        "slug": "model-usage",
+        "score": 9.28364075738256
+      },
+      {
+        "slug": "trello",
+        "score": 9.124687405298001
+      },
+      {
+        "slug": "skill-vetter",
+        "score": 8.994687065187186
+      },
+      {
+        "slug": "slack",
+        "score": 8.957617934313493
+      },
+      {
+        "slug": "sonoscli",
+        "score": 8.638687405311792
+      },
+      {
+        "slug": "video-frames",
+        "score": 8.587664192029166
+      },
+      {
+        "slug": "himalaya",
+        "score": 8.479687065178162
+      },
+      {
+        "slug": "auto-updater",
+        "score": 8.437388986865969
+      },
+      {
+        "slug": "self-improving",
+        "score": 8.285202860787493
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T13:21:12.337695",
+    "skills": [
+      {
+        "slug": "gemini",
+        "score": 8.259922374138878
+      },
+      {
+        "slug": "humanizer",
+        "score": 8.250654946993283
+      },
+      {
+        "slug": "brave-search",
+        "score": 8.142654606863196
+      },
+      {
+        "slug": "blogwatcher",
+        "score": 8.13965494698102
+      },
+      {
+        "slug": "discord",
+        "score": 8.016347062560186
+      },
+      {
+        "slug": "peekaboo",
+        "score": 8.00634804202717
+      },
+      {
+        "slug": "automation-workflows",
+        "score": 7.935654946985108
+      },
+      {
+        "slug": "clawddocs",
+        "score": 7.899654606858864
+      },
+      {
+        "slug": "tmux",
+        "score": 7.892654606837407
+      },
+      {
+        "slug": "apple-notes",
+        "score": 7.848654946975915
+      },
+      {
+        "slug": "multi-search-engine",
+        "score": 7.7974929882651995
+      },
+      {
+        "slug": "clawdhub",
+        "score": 7.764347015410416
+      },
+      {
+        "slug": "spotify-player",
+        "score": 7.75034834564629
+      },
+      {
+        "slug": "goplaces",
+        "score": 7.66863173369005
+      },
+      {
+        "slug": "youtube-watcher",
+        "score": 7.6476549469827155
+      },
+      {
+        "slug": "1password",
+        "score": 7.647654946959413
+      },
+      {
+        "slug": "apple-reminders",
+        "score": 7.613654946964123
+      },
+      {
+        "slug": "stock-analysis",
+        "score": 7.584356741657719
+      },
+      {
+        "slug": "openai-whisper-api",
+        "score": 7.576347853595988
+      },
+      {
+        "slug": "elite-longterm-memory",
+        "score": 7.54844395377152
+      },
+      {
+        "slug": "api-gateway",
+        "score": 7.51936846164807
+      },
+      {
+        "slug": "desktop-control",
+        "score": 7.500477426378396
+      },
+      {
+        "slug": "openai-image-gen",
+        "score": 7.408631447269902
+      },
+      {
+        "slug": "free-ride",
+        "score": 7.392654946985579
+      },
+      {
+        "slug": "sag",
+        "score": 7.3926549469645
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T13:30:42.401445",
+    "skills": []
+  },
+  {
+    "timestamp": "2026-03-10T13:36:10.569786",
+    "skills": [
+      {
+        "slug": "caldav-calendar",
+        "score": 7.37227970730425
+      },
+      {
+        "slug": "session-logs",
+        "score": 7.358421783685868
+      },
+      {
+        "slug": "marketing-mode",
+        "score": 7.326293555445448
+      },
+      {
+        "slug": "markdown-converter",
+        "score": 7.2975624256666585
+      },
+      {
+        "slug": "humanize-ai-text",
+        "score": 7.281178024827161
+      },
+      {
+        "slug": "answeroverflow",
+        "score": 7.2755856389201226
+      },
+      {
+        "slug": "stock-market-pro",
+        "score": 7.2454695564547125
+      },
+      {
+        "slug": "superdesign",
+        "score": 7.199585298814035
+      },
+      {
+        "slug": "gifgrep",
+        "score": 7.104538991013044
+      },
+      {
+        "slug": "youtube-api-skill",
+        "score": 7.098585638945686
+      },
+      {
+        "slug": "imsg",
+        "score": 6.989378090703931
+      },
+      {
+        "slug": "baidu-search",
+        "score": 6.897502137945369
+      },
+      {
+        "slug": "oracle",
+        "score": 6.86697863615069
+      },
+      {
+        "slug": "playwright-mcp",
+        "score": 6.822585298817896
+      },
+      {
+        "slug": "healthcheck",
+        "score": 6.800357697257957
+      },
+      {
+        "slug": "byterover",
+        "score": 6.781058360243207
+      },
+      {
+        "slug": "n8n-workflow-automation",
+        "score": 6.775539335924219
+      },
+      {
+        "slug": "memory-setup",
+        "score": 6.766326927812422
+      },
+      {
+        "slug": "qmd",
+        "score": 6.76358529881944
+      },
+      {
+        "slug": "camsnap",
+        "score": 6.726577602046127
+      },
+      {
+        "slug": "things-mac",
+        "score": 6.609216167938967
+      },
+      {
+        "slug": "gmail",
+        "score": 6.569585298822831
+      },
+      {
+        "slug": "browser-use",
+        "score": 6.5423044994390605
+      },
+      {
+        "slug": "news-summary",
+        "score": 6.4859485948078675
+      },
+      {
+        "slug": "imap-smtp-email",
+        "score": 6.379034645194838
+      }
+    ]
+  }
+]
